@@ -1,0 +1,31 @@
+category,merchant,transactions,fraud_transactions,fraud_rate_pct,fraud_loss,rank_in_category
+shopping_net,Schumm PLC,2513,57.0,2.27,57107.0,1
+shopping_net,Lemke-Gutmann,2540,54.0,2.13,54259.0,2
+misc_net,Volkman Ltd,1541,36.0,2.34,30197.0,1
+misc_net,Flatley-Durgan,1552,36.0,2.32,29091.0,2
+shopping_pos,Friesen Inc,3339,30.0,0.9,26845.0,1
+shopping_pos,Kuhn LLC,3432,31.0,0.9,26817.0,2
+grocery_pos,"Lockman, West and Runte",3231,56.0,1.73,17209.0,1
+grocery_pos,"Kovacek, Dibbert and Ondricka",3249,56.0,1.72,17194.0,2
+entertainment,Abbott-Rogahn,2446,11.0,0.45,5184.0,1
+entertainment,Effertz LLC,2393,11.0,0.46,5003.0,2
+home,Champlin-Casper,3150,9.0,0.29,2335.0,1
+home,Botsford and Sons,3192,9.0,0.28,2239.0,2
+misc_pos,Gislason Group,2184,12.0,0.55,1587.0,1
+misc_pos,"Lehner, Reichert and Mills",2250,7.0,0.31,1466.0,2
+food_dining,O'Hara-Wilderman,2547,9.0,0.35,1084.0,1
+food_dining,"Langosh, Wintheiser and Hyatt",2595,8.0,0.31,966.0,2
+gas_transport,"Christiansen, Goyette and Schamberger",2876,24.0,0.83,253.0,1
+gas_transport,Kuvalis Ltd,2889,25.0,0.87,242.0,2
+personal_care,Hills-Boyer,2367,9.0,0.38,225.0,1
+personal_care,Abbott-Steuber,2375,10.0,0.42,193.0,2
+personal_care,Watsica LLC,2466,8.0,0.32,193.0,2
+kids_pets,Crona and Sons,2906,9.0,0.31,181.0,1
+kids_pets,Windler LLC,2983,8.0,0.27,164.0,2
+health_fitness,Erdman-Durgan,2128,7.0,0.33,144.0,1
+health_fitness,Kertzmann LLC,2145,7.0,0.33,136.0,2
+grocery_net,Trantow PLC,1463,9.0,0.62,97.0,1
+travel,Kessler Inc,1137,6.0,0.53,60.0,1
+travel,Breitenberg LLC,1068,6.0,0.56,59.0,2
+travel,Leannon-Nikolaus,1116,6.0,0.54,59.0,2
+grocery_net,Rempel PLC,1460,6.0,0.41,57.0,2

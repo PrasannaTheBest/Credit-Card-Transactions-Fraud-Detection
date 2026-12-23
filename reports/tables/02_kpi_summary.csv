@@ -1,0 +1,2 @@
+transactions,cards,merchants,fraud_transactions,fraud_rate_pct,total_spend,fraud_loss,fraud_loss_pct_of_spend,avg_fraud_amount,avg_genuine_amount
+1702238,997,693,9462.0,0.556,121840310.0,5116573.0,4.2,540.75,68.95

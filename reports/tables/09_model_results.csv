@@ -1,0 +1,4 @@
+model,average_precision,precision,recall,fraud_loss_caught_pct,alerts_per_day,false_alarms,missed_frauds,threshold
+Rule: $200+ between 22:00 and 04:00,0.1353,0.2034,0.6565,85.4028,43.2064,6677.0,892.0,1.0
+Logistic regression,0.5033,0.5182,0.5472,75.8137,14.1341,1321.0,1176.0,0.9548
+Gradient boosting,0.9591,0.8798,0.9072,94.0884,13.8042,322.0,241.0,0.2436

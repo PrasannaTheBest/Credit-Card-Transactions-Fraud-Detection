@@ -1,0 +1,2 @@
+cards_with_fraud,frauds_per_card,total_loss,pct_loss_after_first_fraud,pct_loss_over_1h_after_first,pct_loss_over_24h_after_first
+978,9.7,5116573.0,92.6,88.7,42.3

@@ -1,0 +1,11 @@
+feature,importance
+amt,0.9117
+category,0.7272
+spend_past_24h,0.3114
+txns_past_24h,0.0736
+hour_of_day,0.0651
+amt_vs_card_avg_30d,0.0236
+amt_vs_card_category_avg_30d,0.0176
+txns_past_1h,0.0047
+day_of_week,0.0013
+distance_km,0.0001
