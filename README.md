@@ -1,4 +1,8 @@
-# Credit Card Transactions Fraud Detection
+![Credit Card Fraud Detection: Catching 91% of fraud at 88% precision, tested on later data](docs/banner.svg)
+
+[Study guide](docs/GUIDE.md) · [Study guide as PDF](docs/GUIDE.pdf)
+
+<!-- end header -->
 
 Which card transactions are fraudulent, when and where do they happen, and how many can be caught without burying analysts in false alarms? This project answers that with **SQL** (DuckDB) and **Python** on 1.7 million simulated card transactions.
 
